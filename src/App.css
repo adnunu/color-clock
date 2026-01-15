@@ -1,0 +1,158 @@
+
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Main app container */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  font-family: 'Arial', sans-serif;
+  padding: 20px;
+}
+
+/* Clock widget styling */
+.clock-widget {
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  max-width: 600px;
+  width: 100%;
+  border: 3px solid #2575fc;
+}
+
+/* Header styling */
+h1 {
+  color: #2c3e50;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Time display styling */
+.time-display {
+  font-size: 4.5rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin: 20px 0;
+  font-family: 'Courier New', monospace;
+  letter-spacing: 3px;
+  text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  border-radius: 15px;
+  color: white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Date display styling */
+.date-display {
+  font-size: 1.8rem;
+  color: #34495e;
+  margin: 20px 0 30px 0;
+  font-weight: 600;
+  padding: 15px;
+  background-color: #e8f4fc;
+  border-radius: 10px;
+  border-left: 5px solid #3498db;
+}
+
+/* Info section styling */
+.info-section {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 2px solid #ecf0f1;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.info-section p {
+  color: #2c3e50;
+  font-size: 1.1rem;
+  padding: 10px 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.info-section p:first-child {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}
+
+.info-section p:last-child {
+  background-color: #f3e5f5;
+  color: #7b1fa2;
+}
+
+/* Animation for time updates */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+
+.time-display {
+  animation: pulse 1s ease-in-out infinite;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .clock-widget {
+    padding: 25px;
+    margin: 15px;
+  }
+  
+  h1 {
+    font-size: 2rem;
+  }
+  
+  .time-display {
+    font-size: 3rem;
+    padding: 15px;
+  }
+  
+  .date-display {
+    font-size: 1.4rem;
+  }
+  
+  .info-section {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .clock-widget {
+    padding: 20px;
+  }
+  
+  h1 {
+    font-size: 1.6rem;
+  }
+  
+  .time-display {
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+  }
+  
+  .date-display {
+    font-size: 1.2rem;
+  }
+}
